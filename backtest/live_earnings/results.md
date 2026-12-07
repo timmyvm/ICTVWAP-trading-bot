@@ -1,6 +1,6 @@
 # v0.29-live — live earnings reader: results
 
-Scored 2026-12-04 17:55 New York time by `python backtest/live_earnings_reader.py --score`. Every call is scored from the first regular-session open after its decision date (adjusted open) to the adjusted close of the 20th session; costs 0.10 % per side plus 3 %/yr short financing on DOWN calls. Hit = the move went the called way, before costs; hit rates and means use closed calls only.
+Scored 2026-12-07 17:54 New York time by `python backtest/live_earnings_reader.py --score`. Every call is scored from the first regular-session open after its decision date (adjusted open) to the adjusted close of the 20th session; costs 0.10 % per side plus 3 %/yr short financing on DOWN calls. Hit = the move went the called way, before costs; hit rates and means use closed calls only.
 
 ## Counts
 
@@ -12,12 +12,12 @@ Scored 2026-12-04 17:55 New York time by `python backtest/live_earnings_reader.p
 
 | confidence | closed | open | pending | hit rate | mean net |
 |---|---:|---:|---:|---:|---:|
-| [0.50-0.60) | 200 | 62 | 7 | 61 % (122/200) | +0.28 % |
-| [0.60-0.70) | 77 | 21 | 0 | 52 % (40/77) | -1.11 % |
+| [0.50-0.60) | 222 | 47 | 0 | 62 % (137/222) | +0.43 % |
+| [0.60-0.70) | 91 | 7 | 0 | 51 % (46/91) | -0.89 % |
 | [0.70-0.80) | 0 | 0 | 0 | n/a | n/a |
 | [0.80-0.90) | 0 | 0 | 0 | n/a | n/a |
 | [0.90-1.00] | 0 | 0 | 0 | n/a | n/a |
-| all | 277 | 83 | 7 | 58 % (162/277) | -0.10 % |
+| all | 313 | 54 | 0 | 58 % (183/313) | +0.05 % |
 
 ## Paper trades (confidence >= 0.70: 1 % of the portfolio; >= 0.90: 2 %)
 
@@ -30,11 +30,11 @@ Model calls on 400 recorded events (2 skipped: no s1 or reaction).
 
 | model confidence | closed | open | pending | hit rate | mean net |
 |---|---:|---:|---:|---:|---:|
-| [0.50-0.60) | 305 | 88 | 7 | 60 % (184/305) | -0.01 % |
+| [0.50-0.60) | 344 | 56 | 0 | 60 % (206/344) | +0.21 % |
 | [0.60-0.70) | 0 | 0 | 0 | n/a | n/a |
 | [0.70-0.80) | 0 | 0 | 0 | n/a | n/a |
 | [0.80-0.90) | 0 | 0 | 0 | n/a | n/a |
 | [0.90-1.00] | 0 | 0 | 0 | n/a | n/a |
-| all | 305 | 88 | 7 | 60 % (184/305) | -0.01 % |
+| all | 344 | 56 | 0 | 60 % (206/344) | +0.21 % |
 
-Head to head on closed events where Claude had a view: Claude 162 of 277, model 167 of 277; same direction on 238 of 277.
+Head to head on closed events where Claude had a view: Claude 183 of 313, model 187 of 313; same direction on 271 of 313.

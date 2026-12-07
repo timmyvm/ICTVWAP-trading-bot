@@ -30,3 +30,4 @@
 2026-12-02T22:57:39Z T=2026-12-02 events=3 calls=3 paper_trades_opened=0 status=ok
 2026-12-03T22:57:48Z T=2026-12-03 events=1 calls=1 paper_trades_opened=0 status=ok
 2026-12-04T22:57:56Z T=2026-12-04 events=7 calls=7 paper_trades_opened=0 status=ok
+2026-12-07T22:57:16Z T=2026-12-07 events=0 calls=0 paper_trades_opened=0 status=ok (0 S&P 500 events for Fri 2026-12-04; prepare warned S&P 500 list is 63 days old, universe not refreshed)
